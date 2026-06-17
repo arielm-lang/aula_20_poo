@@ -18,13 +18,11 @@ class Celular:
             self.bateria = 100
         print(f"Bateria atual: {self.bateria}%")
 
-
-# Programa principal
 marca = input("Digite a marca do celular: ")
 modelo = input("Digite o modelo do celular: ")
 bateria = int(input("Digite a porcentagem da bateria: "))
 
 celular1 = Celular(marca, modelo, bateria)
 
-celular1.ligar()      # descarrega 10%
-celular1.carregar()   # carrega 10%
+celular1.ligar()
+celular1.carregar()
